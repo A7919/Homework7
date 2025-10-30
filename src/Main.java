@@ -2,14 +2,15 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        // Задача № 1
 
-        for (int i = 0; i <= 10; i = i + 1) {
+        // Задача №  1
+
+        for (int i = 1; i <= 10; i = i + 1) {
             System.out.println(i);
         }
         // Задача № 2
 
-        for (int i = 10; i > 0; i = i - 2) {
+        for (int i = 10; i > 0; i = i - 1) {
             System.out.println(i);
         }
         // Задача № 3
@@ -41,14 +42,14 @@ public class Main {
 
         int accum = 29000;
         int total = 0;
-        for (int i = 0; i < 12; i++) {
+        for (int i = 1; i <= 12; i++) {
             total = total + accum;
             System.out.println("Месяц " + i + " сумма накоплений равна " + total + " рублей ");
         }
         // Задача № 9
 
-        for (int i = 0; i < 12; i++) {
-            accum = accum + accum / 100;
+        for (int i = 1; i < 12; i++) {
+            total = total + total / 100;
             total = total + accum;
             System.out.println("Месяц " + i + " сумма накоплений равна " + total + " рублей ");
         }
@@ -56,7 +57,7 @@ public class Main {
 
         int number = 2;
         for (int i = 1; i <= 10; i++) {
-            System.out.println(number * i);
+            System.out.println("2 * " + i + " = " + number * i);
         }
     }
 }
